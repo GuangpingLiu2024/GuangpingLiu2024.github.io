@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Guangping Liu</title>
+  <meta name="description" content="Research projects by Guangping Liu: WheelArm-Sim, self-pacing treadmill and earlier projects.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231E4632'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='15' font-weight='700' fill='white' text-anchor='middle'%3EGL%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Guangping Liu</a>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="news.html">News</a>
+        <a href="life.html">Life</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <div class="page-title">
+        <h1>Research</h1>
+        <p class="lead">Assistive robotics, robot simulation and human robot interaction.</p>
+      </div>
+      <article class="card project">
+        <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/m4w6PAx8fN8" title="WheelArm-Sim demo" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <div class="project-text">
+          <span class="tag">Current research</span>
+          <h2>WheelArm-Sim</h2>
+          <p>Although recent advancements in assistive robotics have focused on Wheelchair-Mounted Robot Manipulators (WMRMs), integrated and intuitive control of both the wheelchair and robot arm remains significantly underexplored. Therefore, we introduce WheelArm, a cyber-physical system (CPS) that integrates wheelchair and robotic arm control. This work presents WheelArm-Sim, a simulation framework developed in Isaac Sim for synthetic data collection, which includes an indoor simulation environment and a ROS2-based data collection workflow. A small multimodal dataset has been collected and will be published in the future. In this video, we demonstrate the data collection process using WheelArm-Sim.</p>
+        </div>
+      </article>
+
+      <article class="card project">
+        <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/WSWWkngDGDg" title="Self-pacing treadmill MATLAB app" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <div class="project-text">
+          <span class="tag">Past research</span>
+          <h2>MATLAB App for Treadmills: COM Tracking and Self-Pacing Control</h2>
+          <p>The project develops a force-instrumented self-pacing treadmill Graphical User Interface (GUI) in MATLAB to match individuals' walking or running pace. It simplifies access to force-plate data and assists researchers in conducting cost-effective and efficient studies in the fields of human gait and rehabilitation. During this project, a GUI is built to facilitate communication with the treadmill, a self-pacing algorithm is implemented to control its speed, and a kinetic model is designed to estimate the lateral Center of Mass (COM) movement in walking. Compared with data from Motion Capture Systems in pilot experiments, the model provided highly accurate estimations.</p>
+        </div>
+      </article>
+
+      <section class="card" style="margin-top: 16px">
+        <h2 class="section-title">Earlier projects</h2>
+        <details class="early">
+          <summary>Turtlebot-based SLAM and April Tag Detection</summary>
+          <div class="body">
+            <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/lUepFLHuZ8g" title="Turtlebot SLAM and AprilTag detection" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+            <p>The video showcased above presents our final project for the Mobile Robotics course at Northeastern University. We utilized a Turtlebot3 for Simultaneous Localization and Mapping (SLAM) to explore and map an unknown environment, pinpoint the robot's position, and detect AprilTags using a specialized detection scheme. This project extensively leveraged the Robot Operating System (ROS) alongside off-shelf packages and custom Python scripts, leading to an in-depth understanding of ROS and its applications.</p>
+          </div>
+        </details>
+        <details class="early">
+          <summary>Frozen Lake with Q-Learning</summary>
+          <div class="body">
+            <div class="media-row"><video controls preload="metadata" src="media/frozen-lake.mp4">Your browser does not support the video tag.</video></div>
+            <p>Q-Learning is an off-policy value-based method that uses a TD approach to train its action-value function. In this project, I implement Q-Learning with some libraries to train a model. In this model, our "hero" needs to avoid pools and find a way to get the gift. Keep an eye on my study on DQL.</p>
+          </div>
+        </details>
+        <details class="early">
+          <summary>Feature Attribution in Predicting Survival on the Titanic</summary>
+          <div class="body">
+            <div class="media-row"><img loading="lazy" src="https://github.com/PingpingL/PingpingL.github.io/assets/118013785/43b0e9cf-4056-45d8-aafa-e229ceb03f58" alt="Titanic feature attribution result 1"><img loading="lazy" src="https://github.com/PingpingL/PingpingL.github.io/assets/118013785/763d15f4-ea77-496f-a846-1862a5998006" alt="Titanic feature attribution result 2"><img loading="lazy" src="https://github.com/PingpingL/PingpingL.github.io/assets/118013785/22d13d25-8b13-4a71-af47-2984cff3cb66" alt="Titanic feature attribution result 3"></div>
+            <p>In this machine learning project, we utilized the Titanic passengers' dataset to construct a predictive model for survival, exploring various modeling strategies, including Logistic Regression, Naive Bayes, and Neural Networks. Additionally, driven by an analysis of failure models and a curiosity about feature importance, which could optimize model performance while using fewer features, I utilized the Integrated Gradient and Pytorch framework to estimate the importance of each feature, thereby identifying the most influential attributes within the dataset.</p>
+          </div>
+        </details>
+        <details class="early">
+          <summary>DC Motor Control by Simulink and Arduino IDE</summary>
+          <div class="body">
+            <div class="media-row"><video controls preload="metadata" src="media/dc-motor.mp4">Your browser does not support the video tag.</video></div>
+            <p>The project involves embedded programming with a DC motor using Arduino and Simulink. In it, I employed feedback control coupled with a proportional controller (PD) to manage the motor's velocities and positions.</p>
+          </div>
+        </details>
+        <details class="early">
+          <summary>A Multi-functional Stroller</summary>
+          <div class="body">
+            <div class="media-row"><img loading="lazy" src="https://github.com/PingpingL/PingpingL.github.io/assets/118013785/d7aef2f8-41d1-407f-82db-075ecd873a7d" alt="Multi-functional stroller design in SolidWorks"></div>
+            <p>A Multi-functional Stroller is a comprehensive design to provide a solution for parents to take care of their children. Using SolidWorks, this project went through the detailed design process, generated accurate assembly drawings, and simulated the movement of the stroller using SolidWorks Motion Simulation.</p>
+          </div>
+        </details>
+        <details class="early">
+          <summary>Down-Type Cross-Type Small Parking Space</summary>
+          <div class="body">
+            <div class="media-row"><img loading="lazy" src="https://github.com/PingpingL/PingpingL.github.io/assets/118013785/43896a9f-9404-408a-8eb6-4ede9aee7f51" alt="Parking machine design"><img loading="lazy" src="images/research/parking-1.gif" alt="Parking machine animation 1"><img loading="lazy" src="images/research/parking-2.gif" alt="Parking machine animation 2"></div>
+            <p>This project introduces a parking solution designed to maximize space efficiency in community settings. It features a parking machine that elevates vehicles to a second-floor parking area, thereby allowing the ground level to be utilized for additional parking. This dual-level arrangement optimizes space usage and significantly enhances parking capacity. It won the first prize in the 8th Mechanical Innovative Design Competition for National College Students in China.</p>
+          </div>
+        </details>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; 2026 Guangping Liu</span>
+      <span><a href="mailto:guangping.liu@slu.edu">guangping.liu@slu.edu</a> &middot; <a href="https://github.com/GuangpingLiu2024">GitHub</a></span>
+    </div>
+  </footer>
+  <script src="js/nav.js"></script>
+</body>
+</html>
