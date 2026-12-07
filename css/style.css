@@ -125,7 +125,7 @@ details.early .body { padding: 0 4px 24px; display: flex; flex-direction: column
 .news-item .card { flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
 .news-item h2 { font-size: 22px; line-height: 1.3; }
 .news-photos { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-.news-photos img { border-radius: 10px; width: 100%; height: 300px; object-fit: cover; object-position: center 25%; }
+.news-photos img { border-radius: 10px; width: 100%; height: auto; }
 
 /* Life */
 .life-intro { display: flex; flex-wrap: wrap; gap: 40px; align-items: center; margin-bottom: 64px; }
